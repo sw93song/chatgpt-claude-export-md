@@ -1,0 +1,31 @@
+{
+  "name": "chatgpt-claude-export-md",
+  "version": "1.0.0",
+  "description": "Zero-dependency local parser & CLI to convert ChatGPT and Claude conversations.json exports into clean Markdown (.md) for Obsidian/Notion or a standalone HTML archive.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "chat-export-md": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "chatgpt",
+    "claude",
+    "conversations-json",
+    "markdown",
+    "obsidian",
+    "notion",
+    "export",
+    "archive",
+    "zero-dependency",
+    "cli"
+  ],
+  "homepage": "https://tools.gyrebay.com/chat-export/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
